@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+node_modules/
+case-study/coffee/renders/
+case-study/coffee/mix.wav
+case-study/coffee/loudness-input.json
+case-study/coffee/cues.json
+
+.playwright-cache/

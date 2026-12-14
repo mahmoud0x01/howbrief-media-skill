@@ -1,0 +1,35 @@
+1
+00:00:00,150 --> 00:00:02,369
+Your coffee didn't delete your tiredness.
+
+2
+00:00:03,550 --> 00:00:05,577
+It just muted one of the alarms.
+
+3
+00:00:07,150 --> 00:00:10,691
+While you're awake, adenosine helps build the pressure to sleep.
+
+4
+00:00:12,750 --> 00:00:17,401
+It acts on receptors in your brain. Think: a chemical slow-down signal.
+
+5
+00:00:18,650 --> 00:00:23,953
+Enter caffeine. This little molecule can occupy those adenosine receptors.
+
+6
+00:00:24,550 --> 00:00:29,713
+Adenosine can't activate a receptor while caffeine is sitting in its binding site.
+
+7
+00:00:31,550 --> 00:00:36,009
+You feel more alert. But your need for sleep hasn't magically disappeared.
+
+8
+00:00:37,950 --> 00:00:41,513
+As caffeine wears off, that sleepy feeling can return.
+
+9
+00:00:43,000 --> 00:00:46,947
+Coffee borrowed the spotlight. Sleep still wants its job back.

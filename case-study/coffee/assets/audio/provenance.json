@@ -1,0 +1,24 @@
+[
+  {
+    "category": "whoosh",
+    "title": "Whoosh",
+    "creator": "qubodup",
+    "source": "Freesound (CC0)",
+    "source_url": "https://freesound.org/people/qubodup/sounds/60013/",
+    "license": "CC0 1.0",
+    "credit": "\"Whoosh\" by qubodup (https://freesound.org/people/qubodup/sounds/60013/), CC0",
+    "file": "kit/whoosh.ogg",
+    "bundled": true
+  },
+  {
+    "category": "click",
+    "title": "Classic Click",
+    "creator": "adh.dreaming",
+    "source": "Freesound (CC0)",
+    "source_url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+    "license": "CC0 1.0",
+    "credit": "\"Classic Click\" by adh.dreaming (https://freesound.org/people/adh.dreaming/sounds/671105/), CC0",
+    "file": "kit/click.ogg",
+    "bundled": true
+  }
+]

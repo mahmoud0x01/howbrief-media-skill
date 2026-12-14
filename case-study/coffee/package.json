@@ -1,0 +1,13 @@
+{
+  "name": "how-brief-coffee",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "frames": "node render.mjs checks 0,10,20,29,40,49",
+    "render": "W=1080 H=1920 node render.mjs video coffee-silent 30"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "playwright": "1.62.1"
+  }
+}

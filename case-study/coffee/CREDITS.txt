@@ -1,0 +1,30 @@
+how.brief — Coffee & Sleep
+
+3D ceramic cup/saucer: Tea Set 01, Poly Haven.
+Rico Cilliers (modeling), James Ray Cock (texturing), Jurita Burger (graphic design).
+https://polyhaven.com/a/tea_set_01 — CC0
+
+3D table: Modern Coffee Table 01, Amin / Poly Haven.
+https://polyhaven.com/a/modern_coffee_table_01 — CC0
+
+Lighting: Studio Small 09 / Poly Haven.
+https://polyhaven.com/a/studio_small_09 — CC0
+Powered by Poly Haven (asset acquisition API).
+
+Molecular data: RCSB PDB / wwPDB chemical components CFF and ADN.
+Receptor: PDB 3RFM, Doré et al. (2011), Structure 19:1283–1293.
+https://doi.org/10.1016/j.str.2011.06.014
+https://www.rcsb.org/structure/3RFM
+PDB archive data: CC0. Molecular surface and motion are illustrative.
+
+Whoosh by qubodup, https://freesound.org/people/qubodup/sounds/60013/ — CC0.
+Classic Click by adh.dreaming, https://freesound.org/people/adh.dreaming/sounds/671105/ — CC0.
+Recorded-effects workflow informed by sound-effects / Voxyz_ai's Vox sound-pass prompt.
+
+Narration: synthetic, local Kokoro am_michael, using the previously installed model.
+
+Suggested Instagram caption:
+Your coffee didn't delete your tiredness. Caffeine temporarily blocks adenosine signaling, which helps you feel more alert. Your need for sleep is still there.
+
+A closer look at caffeine, adenosine and one tiny binding site.
+#howbrief #ScienceExplained #Coffee #Caffeine #SleepScience

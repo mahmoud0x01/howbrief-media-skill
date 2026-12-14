@@ -1,0 +1,31 @@
+{
+  "full_decode": "passed",
+  "duration": 50,
+  "frames": 1500,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "video": "H264 yuv420p limited BT709",
+  "audio": "AAC stereo 48kHz",
+  "integrated_lufs": -14.24,
+  "true_peak_dbtp": -1.43,
+  "lra_lu": 4.9,
+  "encoded_frame_times": [
+    0.5,
+    4,
+    6.5,
+    10,
+    15,
+    20,
+    24,
+    28,
+    35,
+    40,
+    44,
+    49
+  ],
+  "voice": "synthetic Kokoro am_michael",
+  "not_checked": "Audio not auditioned by ear; captions use measured sentence windows with approximate phrase splitting."
+}

@@ -1,0 +1,78 @@
+{
+  "total": 50,
+  "voice": "Kokoro am_michael, local synthetic narration",
+  "beats": [
+    {
+      "start": 0.15,
+      "end": 2.3686666666666665,
+      "duration": 2.2186666666666666,
+      "slot_end": 3.3,
+      "text": "Your coffee didn't delete your tiredness.",
+      "file": "voice/local0.wav"
+    },
+    {
+      "start": 3.55,
+      "end": 5.576666666666666,
+      "duration": 2.026666666666667,
+      "slot_end": 6.7,
+      "text": "It just muted one of the alarms.",
+      "file": "voice/local1.wav"
+    },
+    {
+      "start": 7.15,
+      "end": 10.691333333333333,
+      "duration": 3.541333333333333,
+      "slot_end": 12.4,
+      "text": "While you're awake, adenosine helps build the pressure to sleep.",
+      "file": "voice/local2.wav"
+    },
+    {
+      "start": 12.75,
+      "end": 17.400666666666666,
+      "duration": 4.650666666666667,
+      "slot_end": 18.3,
+      "text": "It acts on receptors in your brain. Think: a chemical slow-down signal.",
+      "file": "voice/local3.wav"
+    },
+    {
+      "start": 18.65,
+      "end": 23.952541666666665,
+      "duration": 5.3025416666666665,
+      "slot_end": 24.1,
+      "text": "Enter caffeine. This little molecule can occupy those adenosine receptors.",
+      "file": "voice/local4.wav"
+    },
+    {
+      "start": 24.55,
+      "end": 29.712666666666667,
+      "duration": 5.1626666666666665,
+      "slot_end": 31.1,
+      "text": "Adenosine can't activate a receptor while caffeine is sitting in its binding site.",
+      "file": "voice/local5.wav"
+    },
+    {
+      "start": 31.55,
+      "end": 36.00866666666667,
+      "duration": 4.458666666666667,
+      "slot_end": 37.5,
+      "text": "You feel more alert. But your need for sleep hasn't magically disappeared.",
+      "file": "voice/local6.wav"
+    },
+    {
+      "start": 37.95,
+      "end": 41.51266666666667,
+      "duration": 3.562666666666667,
+      "slot_end": 42.5,
+      "text": "As caffeine wears off, that sleepy feeling can return.",
+      "file": "voice/local7.wav"
+    },
+    {
+      "start": 43.0,
+      "end": 46.946666666666665,
+      "duration": 3.9466666666666668,
+      "slot_end": 48.8,
+      "text": "Coffee borrowed the spotlight. Sleep still wants its job back.",
+      "file": "voice/local8.wav"
+    }
+  ]
+}
