@@ -22,7 +22,7 @@ python3 /tmp/render-qc/render_qc.py renders/coffee.mp4 \
   --profile /tmp/render-qc/profiles/howbrief.json --json
 ```
 
-The [recorded QC report](demo/original-qc.json) is from the original full export. Pixel output can vary with Chromium builds and graphics backends. [Original export notes](QA.md) include frame sampling and caption caveats.
+The [original QC report](demo/original-qc.json) and [full rebuild report](demo/rebuilt-qc.json) both pass the delivery profile. The full rebuild used local Chrome with ANGLE Metal. A separate clean checkout rendered and decoded the 60-frame smoke test with Playwright's own Chromium. Pixel output can vary with Chromium builds and graphics backends. [Original export notes](QA.md) include frame sampling and caption caveats.
 
 ## How it works
 

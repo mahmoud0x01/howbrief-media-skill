@@ -1,0 +1,135 @@
+{
+  "status": "pass",
+  "sha256": "ef582866066cb5600e8c7b88b10e3bc2e72f1643a432a2d2ba3a5db12cb1307f",
+  "checks": [
+    {
+      "name": "stream_layout",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "width",
+      "actual": 1080,
+      "expected": 1080,
+      "passed": true
+    },
+    {
+      "name": "height",
+      "actual": 1920,
+      "expected": 1920,
+      "passed": true
+    },
+    {
+      "name": "pix_fmt",
+      "actual": "yuv420p",
+      "expected": "yuv420p",
+      "passed": true
+    },
+    {
+      "name": "color_space",
+      "actual": "bt709",
+      "expected": "bt709",
+      "passed": true
+    },
+    {
+      "name": "color_range",
+      "actual": "tv",
+      "expected": "tv",
+      "passed": true
+    },
+    {
+      "name": "color_transfer",
+      "actual": "bt709",
+      "expected": "bt709",
+      "passed": true
+    },
+    {
+      "name": "color_primaries",
+      "actual": "bt709",
+      "expected": "bt709",
+      "passed": true
+    },
+    {
+      "name": "video_codec",
+      "actual": "h264",
+      "expected": "h264",
+      "passed": true
+    },
+    {
+      "name": "audio_codec",
+      "actual": "aac",
+      "expected": "aac",
+      "passed": true
+    },
+    {
+      "name": "sample_rate",
+      "actual": 48000,
+      "expected": 48000,
+      "passed": true
+    },
+    {
+      "name": "channels",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "decoded_frames",
+      "actual": 1500,
+      "expected": 1500,
+      "passed": true
+    },
+    {
+      "name": "frame_cadence",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "av_start_offset_ms",
+      "actual": 0.0,
+      "expected": {
+        "max_ms": 45.0
+      },
+      "passed": true
+    },
+    {
+      "name": "av_end_offset_ms",
+      "actual": 0.0,
+      "expected": {
+        "max_ms": 45.0
+      },
+      "passed": true
+    },
+    {
+      "name": "full_decode",
+      "actual": "clean",
+      "expected": "clean",
+      "passed": true
+    },
+    {
+      "name": "integrated_lufs",
+      "actual": -14.24,
+      "expected": {
+        "target": -14.0,
+        "tolerance": 1.0
+      },
+      "passed": true
+    },
+    {
+      "name": "true_peak_dbtp",
+      "actual": -1.43,
+      "expected": {
+        "max": -1.0
+      },
+      "passed": true
+    }
+  ]
+}
